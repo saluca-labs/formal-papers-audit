@@ -1,0 +1,10 @@
+formal-papers-audit
+Copyright 2026 Saluca Labs
+
+The data in results/ is derived from formalization.yaml and README.md files in the
+google-deepmind/formal-papers-* repositories (https://github.com/google-deepmind/formal-papers),
+"Formal Papers: A Shared Lean 4 Library and Formalized Paper Corpus", by The Formal Papers
+Authors, licensed under the Apache License, Version 2.0. Those files are not redistributed here;
+results/ holds counts and per-work fields extracted from them.
+
+This project is not affiliated with or endorsed by Google or Google DeepMind.

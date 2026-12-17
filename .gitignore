@@ -1,0 +1,4 @@
+staging/
+fetched/
+__pycache__/
+*.pyc

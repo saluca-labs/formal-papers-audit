@@ -1,0 +1,259 @@
+{
+  "label": "c25051-2026-12-05T2210Z",
+  "papers": 25051,
+  "yaml_parse_errors": [],
+  "repos_total": 42,
+  "repos_with_zero_papers": [
+    "formal-papers-1500s",
+    "formal-papers-1600s",
+    "formal-papers-1700s",
+    "formal-papers-1800s",
+    "formal-papers-1900s",
+    "formal-papers-1910s",
+    "formal-papers-1920s",
+    "formal-papers-1930s",
+    "formal-papers-1940s",
+    "formal-papers-1950s",
+    "formal-papers-1960s",
+    "formal-papers-1970s",
+    "formal-papers-1980s",
+    "formal-papers-1990s",
+    "formal-papers-2000",
+    "formal-papers-2001",
+    "formal-papers-2002",
+    "formal-papers-2003",
+    "formal-papers-pre1500"
+  ],
+  "papers_per_repo": {
+    "formal-papers-2004": 2,
+    "formal-papers-2005": 2,
+    "formal-papers-2006": 2,
+    "formal-papers-2007": 3,
+    "formal-papers-2008": 46,
+    "formal-papers-2009": 62,
+    "formal-papers-2010": 77,
+    "formal-papers-2011": 64,
+    "formal-papers-2012": 106,
+    "formal-papers-2013": 109,
+    "formal-papers-2014": 127,
+    "formal-papers-2015": 152,
+    "formal-papers-2016": 132,
+    "formal-papers-2017": 156,
+    "formal-papers-2018": 230,
+    "formal-papers-2019": 334,
+    "formal-papers-2020": 733,
+    "formal-papers-2021": 2756,
+    "formal-papers-2022": 3167,
+    "formal-papers-2023": 3652,
+    "formal-papers-2024": 4246,
+    "formal-papers-2025": 4147,
+    "formal-papers-2026": 4746
+  },
+  "source_category": {
+    "arxiv": 24918,
+    "other": 112,
+    "journals": 19,
+    "null": 2
+  },
+  "models": {
+    "Gemini 4": 24461,
+    "": 588,
+    "Gemini": 2
+  },
+  "methods": {
+    "autonomous": 25043,
+    "agent": 8
+  },
+  "review_status": {
+    "agent-reviewed": 25051
+  },
+  "reviewers": {
+    "": 25044,
+    "dual-pass reviewer": 5,
+    "automated-reviewer": 1,
+    "dual-pass adversarial reviewer": 1
+  },
+  "author_endorsement": {
+    "not-contacted": 25051
+  },
+  "license": {
+    "CC-BY-4.0": 23038,
+    "CC0-1.0": 1330,
+    "CC-BY-3.0": 569,
+    "CC-PDDC": 114
+  },
+  "subject": {
+    "math": 12612,
+    "unclassified": 4925,
+    "cs": 4618,
+    "physics-other": 732,
+    "quant-ph": 634,
+    "stat": 451,
+    "eess": 438,
+    "math-ph": 419,
+    "q-bio": 120,
+    "q-fin": 55,
+    "econ": 47
+  },
+  "year_min": 2002,
+  "year_max": 2026,
+  "papers_year_ge_2020": 23451,
+  "papers_year_ge_2020_pct": 93.61,
+  "papers_year_lt_2004": 1,
+  "sorry_count_nonzero": 0,
+  "papers_with_nonstandard_axioms": 26,
+  "papers_with_nonstandard_axioms_pct": 0.1,
+  "top_nonstandard_axioms": {
+    "PaperLib.RiemannZeta.re_eq_half_of_eq_zero": 3,
+    "PaperLib.Nat.dusart_exists_prime_Icc": 2,
+    "PaperLib.GroupTheory.FiniteSimpleGroup.finite_isSimpleGroup_and_natCard_eq_iff": 1,
+    "MeasureTheory.bbbf_local_young_connected_interior": 1,
+    "PaperLib.TopologicalGroup.malcev_iwasawa_connected_locallyCompact": 1,
+    "TopologicalGroup.knapp_iwasawa_semisimple_finite_center": 1,
+    "PaperLib.MultidimYoungDiagram.koutschanKauersZeilberger_qTSPP": 1,
+    "PaperLib.DirichletCharacter.re_eq_half_of_LFunction_eq_zero": 1,
+    "PaperLib.NumberField.matveev_reducedDegree_linearForm_log": 1,
+    "SimpleGraph.IsBipartite.exists_isMatching_isVertexCover": 1,
+    "PaperLib.PatlakKellerSegel.wei_twod_pks_dichotomy": 1,
+    "PaperLib.BlockDesign.exists_threshold_isTGDD_fin": 1,
+    "PaperLib.MvPolynomial.not_mem_tameSubgroup_of_weightInitialForm": 1,
+    "PaperLib.SimpleGraph.exists_subgraph_degree_modEq_of_isEdgeConnected": 1,
+    "TopologicalSpace.exists_circleOfPseudoArcs": 1
+  },
+  "flag_refuted_key_results_heading": 897,
+  "flag_refuted_key_results_heading_pct": 3.58,
+  "flag_refuted_by_subject": {
+    "math": {
+      "papers": 12612,
+      "flagged": 239,
+      "share_pct": 1.9
+    },
+    "unclassified": {
+      "papers": 4925,
+      "flagged": 298,
+      "share_pct": 6.05
+    },
+    "cs": {
+      "papers": 4618,
+      "flagged": 241,
+      "share_pct": 5.22
+    },
+    "physics-other": {
+      "papers": 732,
+      "flagged": 22,
+      "share_pct": 3.01
+    },
+    "quant-ph": {
+      "papers": 634,
+      "flagged": 23,
+      "share_pct": 3.63
+    },
+    "stat": {
+      "papers": 451,
+      "flagged": 21,
+      "share_pct": 4.66
+    },
+    "eess": {
+      "papers": 438,
+      "flagged": 24,
+      "share_pct": 5.48
+    },
+    "math-ph": {
+      "papers": 419,
+      "flagged": 20,
+      "share_pct": 4.77
+    },
+    "q-bio": {
+      "papers": 120,
+      "flagged": 4,
+      "share_pct": 3.33
+    },
+    "q-fin": {
+      "papers": 55,
+      "flagged": 2,
+      "share_pct": 3.64
+    },
+    "econ": {
+      "papers": 47,
+      "flagged": 3,
+      "share_pct": 6.38
+    }
+  },
+  "flag_any_refut_heading": 969,
+  "flag_discrepancy_or_counterexample_heading": 2765,
+  "flag_discrepancy_by_subject": {
+    "math": {
+      "papers": 12612,
+      "flagged": 1212,
+      "share_pct": 9.61
+    },
+    "unclassified": {
+      "papers": 4925,
+      "flagged": 733,
+      "share_pct": 14.88
+    },
+    "cs": {
+      "papers": 4618,
+      "flagged": 509,
+      "share_pct": 11.02
+    },
+    "physics-other": {
+      "papers": 732,
+      "flagged": 70,
+      "share_pct": 9.56
+    },
+    "quant-ph": {
+      "papers": 634,
+      "flagged": 53,
+      "share_pct": 8.36
+    },
+    "stat": {
+      "papers": 451,
+      "flagged": 62,
+      "share_pct": 13.75
+    },
+    "eess": {
+      "papers": 438,
+      "flagged": 60,
+      "share_pct": 13.7
+    },
+    "math-ph": {
+      "papers": 419,
+      "flagged": 51,
+      "share_pct": 12.17
+    },
+    "q-bio": {
+      "papers": 120,
+      "flagged": 7,
+      "share_pct": 5.83
+    },
+    "q-fin": {
+      "papers": 55,
+      "flagged": 5,
+      "share_pct": 9.09
+    },
+    "econ": {
+      "papers": 47,
+      "flagged": 3,
+      "share_pct": 6.38
+    }
+  },
+  "readme_mentions_refut": 4575,
+  "flagged_arxiv": 897,
+  "flagged_arxiv_version_counts": {
+    "v1": 625,
+    "null": 137,
+    "v2": 90,
+    "v3": 20,
+    "v4": 11,
+    "v5": 5,
+    "2": 2,
+    "v6": 2,
+    "v7": 1,
+    "v8": 1,
+    "v11": 1,
+    "2205.02351v1": 1,
+    "2206.10511v1": 1
+  },
+  "flagged_with_megatheorem": 0
+}

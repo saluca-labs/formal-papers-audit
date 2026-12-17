@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "formal-papers-audit: a metadata measurement of Google DeepMind's Formal Papers"
+message: "If you use this data or code, please cite it using this metadata."
+type: dataset
+authors:
+  - family-names: Ruvalcaba
+    given-names: Cristian
+    affiliation: Saluca Labs
+  - name: "Saluca Agentic AI Research Team"
+date-released: "2026-12-17"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/saluca-labs/formal-papers-audit"
+keywords:
+  - "Lean 4"
+  - "formal mathematics"
+  - "AI review"
+  - "provenance"
+  - "metadata audit"
+abstract: >-
+  Counts and per-work fields from every formalization.yaml and README in the 42 period
+  repositories of Google DeepMind's Formal Papers (24,807 works as of 2026-12-17 UTC), plus a
+  timeline rebuilt from git history: review status, author contact, licences, megatheorem use,
+  and the "Refuted Key Results" README flags before and after their 2026-12-07 removal.
+  Metadata only; no Lean was built and no formalization was checked against its source.
+references:
+  - type: software
+    title: "Formal Papers: A Shared Lean 4 Library and Formalized Paper Corpus"
+    authors:
+      - name: "The Formal Papers Authors"
+    date-released: "2026-12-05"
+    license: Apache-2.0
+    repository-code: "https://github.com/google-deepmind/formal-papers"

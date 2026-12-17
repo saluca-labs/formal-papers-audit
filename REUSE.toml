@@ -1,0 +1,19 @@
+# REUSE declaration of this repository's licences, by path (https://reuse.software/spec-3.3/).
+# House rule ("split by path"): code keeps the repository licence; text and data take the
+# licence of the Zenodo record. Licence texts: LICENSES/.
+version = 1
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Saluca Labs"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Text and data. Later annotations take precedence over earlier ones.
+[[annotations]]
+path = [
+  "results/**",
+  "METHODS.md",
+  "README.md",
+]
+SPDX-FileCopyrightText = "2026 Saluca Labs"
+SPDX-License-Identifier = "CC-BY-4.0"

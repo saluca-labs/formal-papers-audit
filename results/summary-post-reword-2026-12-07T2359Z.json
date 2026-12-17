@@ -1,0 +1,248 @@
+{
+  "label": "post-reword-2026-12-07T2359Z",
+  "papers": 25024,
+  "yaml_parse_errors": [],
+  "repos_total": 42,
+  "repos_with_zero_papers": [],
+  "papers_per_repo": {
+    "formal-papers-1500s": 1,
+    "formal-papers-1600s": 2,
+    "formal-papers-1700s": 1,
+    "formal-papers-1800s": 1,
+    "formal-papers-1900s": 2,
+    "formal-papers-1910s": 2,
+    "formal-papers-1920s": 1,
+    "formal-papers-1930s": 3,
+    "formal-papers-1940s": 2,
+    "formal-papers-1950s": 3,
+    "formal-papers-1960s": 1,
+    "formal-papers-1970s": 1,
+    "formal-papers-1980s": 2,
+    "formal-papers-1990s": 2,
+    "formal-papers-2000": 2,
+    "formal-papers-2001": 1,
+    "formal-papers-2002": 2,
+    "formal-papers-2003": 1,
+    "formal-papers-2004": 2,
+    "formal-papers-2005": 2,
+    "formal-papers-2006": 2,
+    "formal-papers-2007": 3,
+    "formal-papers-2008": 43,
+    "formal-papers-2009": 61,
+    "formal-papers-2010": 73,
+    "formal-papers-2011": 59,
+    "formal-papers-2012": 102,
+    "formal-papers-2013": 109,
+    "formal-papers-2014": 125,
+    "formal-papers-2015": 141,
+    "formal-papers-2016": 121,
+    "formal-papers-2017": 149,
+    "formal-papers-2018": 214,
+    "formal-papers-2019": 308,
+    "formal-papers-2020": 710,
+    "formal-papers-2021": 2788,
+    "formal-papers-2022": 3097,
+    "formal-papers-2023": 3601,
+    "formal-papers-2024": 4108,
+    "formal-papers-2025": 4263,
+    "formal-papers-2026": 4912,
+    "formal-papers-pre1500": 1
+  },
+  "source_category": {
+    "arxiv": 24868,
+    "other": 112,
+    "journals": 40,
+    "books": 3,
+    "null": 1
+  },
+  "models": {
+    "Gemini 4": 24410,
+    "": 594,
+    "Gemini": 20
+  },
+  "methods": {
+    "autonomous": 25016,
+    "agent": 8
+  },
+  "review_status": {
+    "agent-reviewed": 25024
+  },
+  "reviewers": {
+    "": 25017,
+    "dual-pass reviewer": 5,
+    "automated-reviewer": 1,
+    "dual-pass adversarial reviewer": 1
+  },
+  "author_endorsement": {
+    "not-contacted": 25010,
+    "n/a": 14
+  },
+  "license": {
+    "CC-BY-4.0": 23006,
+    "CC0-1.0": 1344,
+    "CC-BY-3.0": 538,
+    "CC-PDDC": 115,
+    "LicenseRef-PublicDomain": 14,
+    "CC-PDM-1.0": 7
+  },
+  "subject": {
+    "math": 12751,
+    "unclassified": 4937,
+    "cs": 4497,
+    "physics-other": 709,
+    "quant-ph": 621,
+    "stat": 444,
+    "eess": 428,
+    "math-ph": 419,
+    "q-bio": 118,
+    "q-fin": 55,
+    "econ": 45
+  },
+  "year_min": -300,
+  "year_max": 2026,
+  "papers_year_ge_2020": 23483,
+  "papers_year_ge_2020_pct": 93.84,
+  "papers_year_lt_2004": 32,
+  "sorry_count_nonzero": 0,
+  "papers_with_nonstandard_axioms": 215,
+  "papers_with_nonstandard_axioms_pct": 0.86,
+  "top_nonstandard_axioms": {
+    "PaperLib.NumberField.matveev_reducedDegree_linearForm_log": 26,
+    "PaperLib.RiemannZeta.re_eq_half_of_eq_zero": 15,
+    "PaperLib.GroupTheory.FiniteSimpleGroup.finite_isSimpleGroup_and_natCard_eq_iff": 13,
+    "PaperLib.AlgebraicGeometry.AbelianVariety.mazur_torsion": 6,
+    "PaperLib.SimpleGraph.IsBerge.isPerfect_of_finite": 5,
+    "PaperLib.DirichletCharacter.re_eq_half_of_LFunction_eq_zero": 5,
+    "LehmerSequence.biluHanrotVoutier_ge_five": 4,
+    "PaperLib.Nat.baker_harman_pintz_short_interval_primes": 4,
+    "PaperLib.Nat.dusart_exists_prime_Icc": 4,
+    "PaperLib.FiniteFieldIncidence.murphy_petridis_pham_rudnev_stevens_nonzeroIsoscelesTriples": 3,
+    "PaperLib.FourColor.IsWagnerPlanar.colorable_four": 3,
+    "PaperLib.MulAction.classification_doublyTransitive": 3,
+    "Nat.nielsenOddPerfectPrimeFactorBound": 2,
+    "PaperLib.Chebyshev.cullyHugill_dudek_theta_lt_add_two_thirds": 2,
+    "PaperLib.NumberTheory.Sieve.bakerHarman_mikawa_brunTitchmarsh_on_average": 2
+  },
+  "flag_refuted_key_results_heading": 0,
+  "flag_refuted_key_results_heading_pct": 0.0,
+  "flag_refuted_by_subject": {
+    "math": {
+      "papers": 12751,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "unclassified": {
+      "papers": 4937,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "cs": {
+      "papers": 4497,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "physics-other": {
+      "papers": 709,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "quant-ph": {
+      "papers": 621,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "stat": {
+      "papers": 444,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "eess": {
+      "papers": 428,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "math-ph": {
+      "papers": 419,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "q-bio": {
+      "papers": 118,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "q-fin": {
+      "papers": 55,
+      "flagged": 0,
+      "share_pct": 0.0
+    },
+    "econ": {
+      "papers": 45,
+      "flagged": 0,
+      "share_pct": 0.0
+    }
+  },
+  "flag_any_refut_heading": 170,
+  "flag_discrepancy_or_counterexample_heading": 2140,
+  "flag_discrepancy_by_subject": {
+    "math": {
+      "papers": 12751,
+      "flagged": 1037,
+      "share_pct": 8.13
+    },
+    "unclassified": {
+      "papers": 4937,
+      "flagged": 551,
+      "share_pct": 11.16
+    },
+    "cs": {
+      "papers": 4497,
+      "flagged": 311,
+      "share_pct": 6.92
+    },
+    "physics-other": {
+      "papers": 709,
+      "flagged": 61,
+      "share_pct": 8.6
+    },
+    "quant-ph": {
+      "papers": 621,
+      "flagged": 38,
+      "share_pct": 6.12
+    },
+    "stat": {
+      "papers": 444,
+      "flagged": 49,
+      "share_pct": 11.04
+    },
+    "eess": {
+      "papers": 428,
+      "flagged": 47,
+      "share_pct": 10.98
+    },
+    "math-ph": {
+      "papers": 419,
+      "flagged": 38,
+      "share_pct": 9.07
+    },
+    "q-bio": {
+      "papers": 118,
+      "flagged": 3,
+      "share_pct": 2.54
+    },
+    "q-fin": {
+      "papers": 55,
+      "flagged": 3,
+      "share_pct": 5.45
+    },
+    "econ": {
+      "papers": 45,
+      "flagged": 2,
+      "share_pct": 4.44
+    }
+  },
+  "readme_mentions_refut": 4526,
+  "flagged_arxiv": 0,
+  "flagged_arxiv_version_counts": {},
+  "flagged_with_megatheorem": 0
+}
