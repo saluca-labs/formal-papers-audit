@@ -1,0 +1,19 @@
+# formal-papers-audit
+
+> A metadata-only measurement of Google DeepMind's Formal Papers (Lean 4 formalizations of about 25,000 papers): review status, author contact, licences, megatheorem use and the "Refuted Key Results" README flags, at four snapshots from 2026-12-05 to 2026-12-17 UTC. Code Apache-2.0; data and text CC-BY-4.0, declared by path in REUSE.toml.
+
+This is a research record, not a library. No Lean was built and no formalization was checked against its source paper. The upstream metadata belongs to Google DeepMind (Apache-2.0) and is not redistributed; results/ holds counts and per-work fields extracted from it.
+
+The complete public surface is below. Commands: `bash scripts/fetch_metadata.sh <staging_dir> <out_dir>`, `python -I scripts/snapshot_counts.py <staging_root> <out_dir>`, `python -I scripts/measure.py <staging_root> <label> <out_dir>`, `bash scripts/measure_snapshots.sh <staging_dir> <results_dir>`. There is no package, no service and no test suite.
+
+## Start here
+
+- [README](https://github.com/saluca-labs/formal-papers-audit/blob/main/README.md): headline numbers, layout, install, usage, citation
+- [METHODS.md](https://raw.githubusercontent.com/saluca-labs/formal-papers-audit/main/METHODS.md): method, every count and its caveats
+- [AGENTS.md](https://github.com/saluca-labs/formal-papers-audit/blob/main/AGENTS.md): orientation for agents
+
+## Data
+
+- [results/summary-head-2026-12-17.json](https://raw.githubusercontent.com/saluca-labs/formal-papers-audit/main/results/summary-head-2026-12-17.json): aggregate counts as fetched
+- [results/papers-head-2026-12-17.csv](https://raw.githubusercontent.com/saluca-labs/formal-papers-audit/main/results/papers-head-2026-12-17.csv): one row per work
+- [results/timeline-total.csv](https://raw.githubusercontent.com/saluca-labs/formal-papers-audit/main/results/timeline-total.csv): collection size over time

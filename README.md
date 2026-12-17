@@ -10,6 +10,11 @@ against its source paper, and take no position on whether any flagged paper is w
 
 Saluca Labs, 2026. Zenodo DOI to follow.
 
+## Status
+
+Released, v1.0.0: a one-time measurement of the upstream state as of 2026-12-17 04:17 UTC, plus
+the history before it. Not maintained as a live tracker. Not yet independently replicated.
+
 ## Headline numbers
 
 As fetched 2026-12-17 04:17 UTC (last upstream commit 2026-12-11 16:32 UTC), 24,807 works:
@@ -20,7 +25,7 @@ As fetched 2026-12-17 04:17 UTC (last upstream commit 2026-12-11 16:32 UTC), 24,
 | `author_endorsement: not-contacted` | 24,793 (14 `n/a`, none contacted) |
 | `automation.methods: autonomous` | 24,798 |
 | Source licensed CC BY (any version) | 23,328 (94.0%) |
-| Works relying on a megatheorem (non-standard axiom) | 214 (17 assume RH or GRH) |
+| Works relying on a megatheorem (non-standard axiom) | 214 (17 assume the Riemann hypothesis or its generalization) |
 
 From the git history:
 
@@ -50,10 +55,23 @@ Full method, every count and its caveats: [METHODS.md](METHODS.md).
 | `results/timeline-*.csv` | work counts per commit and over time |
 | `results/repo_heads.txt` | the upstream commit each repo was measured at |
 
-## Reproduce
+## Install
 
-Needs git, bash and Python 3 with PyYAML. Fetched files are untrusted data: they are parsed with
-`yaml.safe_load` and regexes, never executed, and the scripts run with `python -I`.
+Needs git, bash and Python 3 with PyYAML (`python -m pip install pyyaml`). Nothing else; there
+is no package to install.
+
+## Quickstart
+
+Read the released numbers without fetching anything:
+
+```bash
+python -c "import json; d=json.load(open('results/summary-head-2026-12-17.json')); print(d['papers'], d['review_status'])"
+```
+
+## Usage
+
+Fetched files are untrusted data: they are parsed with `yaml.safe_load` and regexes, never
+executed, and the scripts run with `python -I`.
 
 ```bash
 bash scripts/fetch_metadata.sh ./staging ./fetched
@@ -65,7 +83,7 @@ bash scripts/measure_snapshots.sh ./staging ./results
 Upstream keeps changing, so a fresh run measures a later state; pin to `results/repo_heads.txt`
 to compare like with like.
 
-## Licence and attribution
+## License
 
 - Code (`scripts/`): Apache-2.0, see [LICENSE](LICENSE).
 - Data and text (`results/`, `METHODS.md`, this README): CC-BY-4.0.
@@ -75,9 +93,21 @@ to compare like with like.
 
 Per-path licences are declared in [REUSE.toml](REUSE.toml).
 
+## Citation
+
+See [CITATION.cff](CITATION.cff). A Zenodo DOI will be added here once the record is published.
+
 ## AI disclosure
 
 The fetch, the scripts, the counts and this README were produced by an agentic AI apparatus
 (the Saluca Agentic AI Research Team, working with a model made by Anthropic). Cristian Ruvalcaba
 approved publication and is accountable for the record. The measurement has not been
 independently replicated; corrections are welcome as issues.
+
+## Links
+
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers): the measured collection and its README
+- [mathlib-initiative/formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml): the metadata schema
+- [saluca.com](https://www.saluca.com): Saluca Labs
+
+_Last updated: 2026-12-17_

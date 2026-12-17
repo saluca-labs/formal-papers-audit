@@ -8,9 +8,7 @@ authors:
     affiliation: Saluca Labs
   - name: "Saluca Agentic AI Research Team"
 date-released: "2026-12-17"
-license:
-  - Apache-2.0
-  - CC-BY-4.0
+license: Apache-2.0
 repository-code: "https://github.com/saluca-labs/formal-papers-audit"
 keywords:
   - "Lean 4"

@@ -1,0 +1,3 @@
+# Merge gate configuration (salucallc/ci-shared). Standard: repo-merge-gate.md.
+[claims]
+none = "A research record. The README states a measurement and its results, not software capabilities; every number is reproduced by rerunning scripts/ as METHODS.md describes."
